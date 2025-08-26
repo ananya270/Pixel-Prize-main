@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" href="../Screenshot 2024-10-12 124539.png" style="width: 30px; height: 30px; border-radius: 100px;">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+    <title>Discover Gallery</title>
+    <link rel="stylesheet" href="discover.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <img src="../Screenshot 2024-10-12 124539.png" alt="logo" style="width: 30px; height: 30px;">
+            <div class="left-nav">
+                <a href="../index.html" class="our-project">Pixel Prize</a>
+            </div>
+            <ul class="nav-list">
+                <li><a href="../index.html">HOME</a></li>
+                <li><a href="../photography/photography.html">PHOTOGRAPHY</a></li>
+                <li><a href="../article.html">ARTICLES</a></li>
+                <li><a href="../contact.html">CONTACT US</a></li>
+            </ul>
+            <div class="right-nav">
+                <li><a href="login.html">SIGN IN</a></li>
+                <li><a href="signup.html">SIGN UP</a></li>
+                <span class="navbar-toggler-icon"><i class="fa-solid fa-bars fa-2xl bar"></i></span>
+            </div>
+        </nav>
+    </header>
+    <div class="gallery-container">
+        <!-- Hero Image with Overlay Text -->
+        <div class="hero-section" data-photographer="Ananya Chauhan" data-location="Delhi,India">
+            <div class="hero-image">
+                <img src="redfort.jpg" alt="Hero image">
+            </div>
+            <div class="hero-overlay">
+                <h1>Discover Amazing Photos</h1>
+            </div>
+        </div>
+        
+        <!-- Gallery Grid -->
+        <div class="gallery">
+            <div class="gallery-item" data-photographer="Aditya Narayana" data-location="Ghaziabad, India">
+                <img src="night road.jpg" alt="Gallery image 1">
+            </div>
+            <div class="gallery-item" data-photographer="Ananya chauhan" data-location="Muzzafarnagar, India">
+                <img src="old man.jpg" alt="Gallery image 2">
+            </div>
+            <div class="gallery-item" data-photographer="Aditya Narayana" data-location="Mirzapur, India">
+                <img src="station.jpg" alt="Gallery image 3">
+            </div>
+            <div class="gallery-item" data-photographer="Ananya Chauhan" data-location="Sydney, Australia">
+                <img src="sea-view.jpg" alt="Gallery image 4">
+            </div>
+            <div class="gallery-item" data-photographer="Aditya Narayana" data-location="Ghaziabad, India">
+                <img src="product.jpg" alt="Gallery image 5">
+            </div>
+            <div class="gallery-item" data-photographer="Ananya Chauhan" data-location="Delhi, India">
+                <img src="auto.jpg" alt="Gallery image 6">
+            </div>
+            <div class="gallery-item" data-photographer="Aditya Narayana" data-location="Delhi, India">
+                <img src="heritage.jpg" alt="Gallery image 7">
+            </div>
+            <div class="gallery-item" data-photographer="Ananya Chauhan" data-location="Muzzafarnagar, India">
+                <img src="diwali.jpg" alt="Gallery image 8">
+            </div>
+            <div class="gallery-item" data-photographer="Aditya Narayana" data-location="Nalanda, India">
+                <img src="oldtemple.jpg" alt="Gallery image 9">
+            </div>
+        </div>
+    </div>
+
+    <!-- Popup Modal -->
+    <div class="modal" id="imageModal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h2>Photo Details</h2>
+            <p>Photographer: <span id="photographer"></span></p>
+            <p>Location: <span id="location"></span></p>
+        </div>
+    </div>
+
+    <script src="discover.js"></script>
+</body>
+</html>
